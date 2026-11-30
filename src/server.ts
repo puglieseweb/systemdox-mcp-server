@@ -19,6 +19,9 @@ import { registerUpdateProjectRule } from "./tools/update-project-rule.js";
 import { registerDeleteProjectRule } from "./tools/delete-project-rule.js";
 import { registerGetPromptTemplates } from "./tools/get-prompt-templates.js";
 import { registerCreatePromptTemplate } from "./tools/create-prompt-template.js";
+import { registerGetPromptTemplate } from "./tools/get-prompt-template.js";
+import { registerUpdatePromptTemplate } from "./tools/update-prompt-template.js";
+import { registerDeletePromptTemplate } from "./tools/delete-prompt-template.js";
 import { registerSkillTools } from "./tools/skills.js";
 import { registerTeamSetupTools } from "./tools/team-setup.js";
 
@@ -38,6 +41,7 @@ const READ_TOOLS = [
   "get_guardrails",
   "get_project_rules",
   "get_prompt_templates",
+  "get_prompt_template",
   "get_specs",
   "get_docs",
   "get_tech_stack",
@@ -59,6 +63,8 @@ const WRITE_TOOLS = [
   "update_project_rule",
   "delete_project_rule",
   "create_prompt_template",
+  "update_prompt_template",
+  "delete_prompt_template",
   "update_spec",
   "report_decision",
   "publish_skill",
@@ -123,6 +129,7 @@ export function createServer(
   registerGetContext(server, apiClient);
   registerGetProjectRules(server, apiClient);
   registerGetPromptTemplates(server, apiClient);
+  registerGetPromptTemplate(server, apiClient);
   registerGetTeamSetup(server, apiClient, { localFiles, keyProblem });
   registerDocumentGraph(server, apiClient);
 
@@ -134,6 +141,8 @@ export function createServer(
   registerUpdateProjectRule(server, apiClient);
   registerDeleteProjectRule(server, apiClient);
   registerCreatePromptTemplate(server, apiClient);
+  registerUpdatePromptTemplate(server, apiClient);
+  registerDeletePromptTemplate(server, apiClient);
 
   // Authored skills: publish, list, install (ADR-216)
   registerSkillTools(server, apiClient, { localFiles });

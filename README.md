@@ -142,12 +142,16 @@ npx @systemdox/mcp-server setup
 
 Read: `get_checks`, `get_specs`, `get_docs`, `get_tech_stack`,
 `get_planning_context`, `get_plan_board`, `get_change`, `get_context`,
-`get_project_rules`, `get_prompt_templates`, `get_team_setup`, `get_document_links`,
-`trace_document_path`, `get_graph_stats`. Write: `create_check`,
+`get_project_rules`, `get_prompt_templates`, `get_prompt_template`, `get_team_setup`,
+`get_document_links`, `trace_document_path`, `get_graph_stats`. Write: `create_check`,
 `update_spec`, `report_decision`, `create_project_rule`,
-`update_project_rule`, `delete_project_rule`, `create_prompt_template`.
+`update_project_rule`, `delete_project_rule`, `create_prompt_template`,
+`update_prompt_template`, `delete_prompt_template`.
 `get_project_rules` shows each rule's id, which `update_project_rule` and
-`delete_project_rule` take. Write tools require an API key with `editor`+ role.
+`delete_project_rule` take. `get_prompt_templates` lists the templates one line
+each, with their ids; `get_prompt_template` reads one in full (and its earlier
+versions), and `update_prompt_template` (partial) and `delete_prompt_template`
+take the id. Write tools require an API key with `editor`+ role.
 
 Skills (ADR-216): `publish_skill`, `list_skills`, `install_skill`. A Claude
 Code skill folder (`SKILL.md` plus its references and scripts) is published

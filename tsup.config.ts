@@ -57,6 +57,13 @@ export default defineConfig({
     "src/tools/get-project-rules.ts",
     "src/tools/update-project-rule.ts",
     "src/tools/delete-project-rule.ts",
+    // Entry points so the edit-prompt-templates binder drives the five
+    // template tools against a faked fetch (TPL-M-nn).
+    "src/tools/get-prompt-templates.ts",
+    "src/tools/get-prompt-template.ts",
+    "src/tools/create-prompt-template.ts",
+    "src/tools/update-prompt-template.ts",
+    "src/tools/delete-prompt-template.ts",
     // Entry points so the authored-skills unit tests drive the folder reader,
     // the install with its edit check, and the three tools against a fake API.
     "src/lib/skills.ts",

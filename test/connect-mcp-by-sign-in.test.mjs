@@ -854,13 +854,13 @@ scenario("MCS-M-33", async () => {
 // ── MCS-4 A connected Claude uses its tools ───────────────────────────────────
 
 const READ_TOOLS = [
-  "get_context", "get_checks", "get_guardrails", "get_project_rules", "get_prompt_templates", "get_specs",
+  "get_context", "get_checks", "get_guardrails", "get_project_rules", "get_prompt_templates", "get_prompt_template", "get_specs",
   "get_docs", "get_tech_stack", "get_planning_context", "get_plan_board", "get_change", "get_team_setup",
   "get_document_links", "trace_document_path", "get_graph_stats", "list_skills", "install_skill", "resolve_person",
 ];
 const WRITE_TOOLS = [
   "create_check", "create_guardrail", "create_project_rule", "update_project_rule", "delete_project_rule",
-  "create_prompt_template", "update_spec", "report_decision", "publish_skill", "publish_setup_part",
+  "create_prompt_template", "update_prompt_template", "delete_prompt_template", "update_spec", "report_decision", "publish_skill", "publish_setup_part",
 ];
 
 const CHECK = { id: "1", title: "No secrets in code", description: "d", category: "security", severity: "high" };
