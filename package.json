@@ -73,11 +73,11 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@aws-sdk/client-dynamodb": "3.1168.0",
-    "@aws-sdk/client-kms": "3.1168.0",
+    "@aws-sdk/client-dynamodb": "3.1184.0",
+    "@aws-sdk/client-kms": "3.1184.0",
     "@aws-sdk/client-secrets-manager": "3.1173.0",
-    "@aws-sdk/lib-dynamodb": "3.1168.0",
-    "@types/node": "^26.6.6",
+    "@aws-sdk/lib-dynamodb": "3.1184.0",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "tsup": "^9.0.0",
     "typescript": "^7.0.2"
